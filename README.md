@@ -2,6 +2,10 @@
 
 A full-stack authentication system built with **MongoDB, Express.js, React, and Node.js (MERN)**. It supports user registration, login, logout, protected routes, and secure password handling using JWT-based authentication.
 
+## Live link
+
+https://authentication-two-psi.vercel.app/
+
 ## Features
 
 - User registration with usrname, email and password
